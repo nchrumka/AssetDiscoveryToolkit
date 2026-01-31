@@ -1,0 +1,81 @@
+{
+  "toolkitVersion": "1.0.0",
+  "organizationName": "Michigan Medicine HITS",
+  "department": "Device Lifecycle Management",
+  
+  "outputSettings": {
+    "formats": [
+      "JSON",
+      "CSV",
+      "HTML"
+    ],
+    "defaultPath": "output",
+    "autoTimestamp": true,
+    "includeComputerName": true
+  },
+  
+  "loggingSettings": {
+    "enabled": true,
+    "logLevel": "INFO",
+    "logPath": "logs",
+    "retentionDays": 30
+  },
+  
+  "collectionSettings": {
+    "systemInfo": {
+      "enabled": true,
+      "includeMemoryDetails": true,
+      "includeDiskDetails": true
+    },
+    "networkInfo": {
+      "enabled": true,
+      "includeWiFiPasswords": false,
+      "attemptPublicIPLookup": true
+    },
+    "softwareInfo": {
+      "enabled": true,
+      "includeStoreApps": true,
+      "includeWindowsFeatures": true,
+      "maxRecentUpdates": 50
+    },
+    "securityInfo": {
+      "enabled": true,
+      "collectBitLockerKeys": true,
+      "collectCertificates": true,
+      "requireAdminForSensitive": true
+    },
+    "userInfo": {
+      "enabled": true,
+      "includeProfilePaths": true,
+      "includeLastLogon": true
+    }
+  },
+  
+  "remoteCollection": {
+    "enabled": true,
+    "defaultTimeout": 300,
+    "maxConcurrentSessions": 5,
+    "retryAttempts": 2
+  },
+  
+  "reporting": {
+    "companyLogo": "",
+    "contactEmail": "",
+    "defaultTemplate": "standard",
+    "includeTimestamp": true
+  },
+  
+  "security": {
+    "maskSensitiveData": false,
+    "encryptBitLockerKeys": false,
+    "requireAdminConfirmation": true,
+    "auditAllOperations": true
+  },
+  
+  "customization": {
+    "menuColor": "Cyan",
+    "successColor": "Green",
+    "errorColor": "Red",
+    "warningColor": "Yellow"
+  }
+}
